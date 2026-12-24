@@ -439,6 +439,25 @@ for (const XL of ['global\\excel\\', 'global\\excel\\base\\']) {
   console.log('Tristram swarm set in ' + XL);
 }
 
+// v6.0: test character. Adds a ready-to-play level 90 Barbarian "test" (Hell + all waypoints, all skill points free)
+// to the mod's save folder on install, unless a character called "test" already exists there.
+{
+  const B64 = 'VapVqmAAAABZAwAA1DrdWQAAAAB0ZXN0AAAAAAAAAAAAAAAAIAoAAAQQHloAAAAAgYYra////////wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAAAAAAAAAAAAAAAAAAAAAAAP//////////////////////////////////////////AACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAABXb28hBgAAACoBAQABEAEQARABEAEQARABAAEAARABEAEQARABEAEQAQABAAEQARABEAEQARABEAEAAQABEAEQARABAAAAAAAAAAEAAAAAAAEQARABEAEQARABEAGAAAAAAAAAAAAAAAAAAQABEAEQARABEAEQARABAAEAARABEAEQARABEAEQAQABAAEQARABEAEQARABEAEAAQABEAEQARABAAAAAAAAAAEAAAAAAAEQARABEAEQARABEAGAAAAAAAAAAAAAAAAAAQABEAEQARABEAEQARABAAEAARABEAEQARABEAEQAQABAAEQARABEAEQARABEAEAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAV1MBAAAAUAACAf////9/AAAAAAAAAAAAAAAAAAAAAAACAf////9/AAAAAAAAAAAAAAAAAAAAAAACAf////9/AAAAAAAAAAAAAAAAAAAAAAABdzQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZ2YAVAmggAAeBmRAIKECZQYA0sEBgHSAAGAMJAAYAwoAasECgFrAQNtg2/wO7D9pZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEpNAABKTQAAamZrZgA=';
+  try {
+    if (!D2RMM.readSaveFile('test.d2s')) {
+      let data;
+      if (typeof Buffer !== 'undefined') data = Buffer.from(B64, 'base64');
+      else {
+        const t = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'; data = [];
+        let bits = 0, val = 0;
+        for (const ch of B64) { if (ch === '=') break; val = ((val << 6) | t.indexOf(ch)) & 0xffffff; bits += 6; if (bits >= 8) { bits -= 8; data.push((val >> bits) & 255); } }
+      }
+      D2RMM.writeSaveFile('test.d2s', data);
+      console.log('Added the level 90 "test" character');
+    }
+  } catch (e) { console.log('Could not add the test character: ' + e); }
+}
+
 // Rename the boss
 const names = tryRead('local\\lng\\strings\\monsters.json');
 if (Array.isArray(names)) {
