@@ -1,0 +1,44 @@
+# Diablo Barbarian — D2R mod (D2RMM)
+
+**Play the Barbarian as Diablo** in Diablo II: Resurrected (single player). By **Taylorsin**.
+
+## What it does
+
+**You are Diablo**
+- The Barbarian uses Diablo's model and animations (worn gear is hidden so he stays Diablo)
+- Diablo's skills on the Barbarian's **Combat Skills** tab, with new painted icons:
+
+| Slot | Skill | Damage | Synergies (+10% per point) |
+|---|---|---|---|
+| Bash | **Lightning Breath** (hold to channel) | Lightning | Cold Touch, Diablo's Charge |
+| Double Swing | **Cold Touch** (blue hands, freezes) | Cold | Lightning Breath |
+| Stun | **Fire Wall** | Fire | Fire Ring, Berserk |
+| Double Throw | **Diablo's Charge** | Physical | Bone Prison |
+| Concentrate | **Fire Ring** | Fire | Fire Wall, Berserk |
+| Leap Attack | **Bone Prison** | — | — |
+
+- Damage grows with skill level so you can play the whole game as Diablo
+- Leap, Whirlwind (claw swipes), warcries and Battle Orders still work
+
+**Bosses are player characters**
+- Andariel = Amazon, Duriel = Paladin, Mephisto = Sorceress, **Diablo = Barbarian**, Baal = Necromancer
+- Eldritch the Rectifier = Assassin, Shenk the Overseer = Druid
+
+**Extras**
+- Diablo's face on the Barbarian in the character screens, red X over the other classes
+- Tristram is packed with monsters
+
+## Install
+
+1. Install **D2RMM**: https://www.nexusmods.com/diablo2resurrected/mods/169
+2. Download this repo (**Code → Download ZIP**) or the zip from **Releases**
+3. Put the **`DiabloBarb2`** folder inside D2RMM's **`mods`** folder
+4. Open D2RMM, tick **Diablo Barbarian**, click **INSTALL MODS**
+5. Launch D2R from D2RMM (or with `-mod D2RMM -txt`) and play a **Barbarian**
+
+Uninstall: untick the mod in D2RMM and click INSTALL MODS again.
+
+## Notes
+- Single player only. Back up your saves.
+- Made for D2R with Reign of the Warlock, D2RMM 1.9.1
+- Fan-made, not affiliated with Blizzard. Diablo II is © Blizzard Entertainment.
