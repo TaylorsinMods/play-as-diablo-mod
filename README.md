@@ -38,6 +38,17 @@
 
 Uninstall: untick the mod in D2RMM and click INSTALL MODS again.
 
+## Test character (optional)
+
+`saves/test.d2s` is a ready-to-play **level 90 Barbarian called "test"**:
+- Hell unlocked, all waypoints, quests done through Act 3 Hell
+- **101 unspent skill points** and **265 unspent stat points**, so you can try all of Diablo's skills your way
+- No items (bring your own gear)
+
+To use it, copy `test.d2s` into:
+`C:\Users\<your name>\Saved Games\Diablo II Resurrected\mods\D2RMM\`
+(create the folder if it isn't there), then launch D2R through D2RMM and pick **test** on the character screen.
+
 ## Notes
 - Single player only. Back up your saves.
 - Made for D2R with Reign of the Warlock, D2RMM 1.9.1
