@@ -1,4 +1,4 @@
-# Diablo Barbarian — D2R mod (D2RMM)
+# Play as Diablo — D2R mod (D2RMM)
 
 **Play the Barbarian as Diablo** in Diablo II: Resurrected (single player). By **Taylorsin**.
 
@@ -31,8 +31,8 @@
 ## Install
 
 1. Install **D2RMM**: https://www.nexusmods.com/diablo2resurrected/mods/169
-2. Download this repo (**Code → Download ZIP**) or the zip from **Releases**
-3. Put the **`DiabloBarb2`** folder inside D2RMM's **`mods`** folder
+2. Download the mod: https://github.com/TaylorsinMods/play-as-diablo-mod/archive/refs/heads/main.zip
+3. Unzip it and put the **`DiabloBarb2`** folder inside D2RMM's **`mods`** folder
 4. Open D2RMM, tick **Diablo Barbarian**, click **INSTALL MODS**
 5. Launch D2R from D2RMM (or with `-mod D2RMM -txt`) and play a **Barbarian**
 
