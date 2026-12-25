@@ -31,6 +31,9 @@
 
 ## Install
 
+> **Note: you must own a copy of Diablo II: Resurrected bought from Blizzard to play this mod.**
+> https://diablo2.blizzard.com
+
 1. Install **D2RMM**: https://www.nexusmods.com/diablo2resurrected/mods/169
 2. Download the mod: https://github.com/TaylorsinMods/play-as-diablo-mod/archive/refs/heads/main.zip
 3. Unzip it and put the **`DiabloBarb2`** folder inside D2RMM's **`mods`** folder
