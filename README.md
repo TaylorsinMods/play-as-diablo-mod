@@ -34,7 +34,7 @@
 1. Install **D2RMM**: https://www.nexusmods.com/diablo2resurrected/mods/169
 2. Download the mod: https://github.com/TaylorsinMods/play-as-diablo-mod/archive/refs/heads/main.zip
 3. Unzip it and put the **`DiabloBarb2`** folder inside D2RMM's **`mods`** folder
-4. Open D2RMM, tick **Diablo Barbarian**, click **INSTALL MODS**
+4. Open D2RMM, tick **Play as Diablo**, click **INSTALL MODS**
 5. Launch D2R from D2RMM (or with `-mod D2RMM -txt`) and play a **Barbarian**
 
 Uninstall: untick the mod in D2RMM and click INSTALL MODS again.
