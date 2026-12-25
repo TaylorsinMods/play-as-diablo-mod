@@ -231,6 +231,12 @@ for (const XL of ['global\\excel\\', 'global\\excel\\base\\']) {
     }
     console.log(slot + ' -> ' + nm + ' (based on ' + donorName + ')');
   }
+  // v6.1: every Barbarian skill (including Diablo's skills on the Barbarian tree) costs a flat 3 mana
+  for (const r of skills.rows) {
+    if (r.charclass !== 'bar' || r.passive === '1') continue;
+    r.mana = '3'; r.lvlmana = '0'; r.manashift = '8';
+    if ('minmana' in r) r.minmana = '3';
+  }
   D2RMM.writeTsv(XL + 'skills.txt', skills); console.log('wrote ' + XL + 'skills.txt');
   D2RMM.writeTsv(XL + 'skilldesc.txt', descs);
   if (Array.isArray(strs)) D2RMM.writeJson('local\\lng\\strings\\skills.json', strs);
