@@ -19,7 +19,7 @@
 
 - Damage grows with skill level so you can play the whole game as Diablo
 - Leap, Whirlwind (claw swipes), warcries and Battle Orders still work
-- **Every Barbarian and Diablo skill costs a flat 3 mana**
+- **Every Barbarian and Diablo skill costs a flat 1 mana**
 
 **Bosses are player characters**
 - Andariel = Amazon, Duriel = Paladin, Mephisto = Sorceress, **Diablo = Barbarian**, Baal = Necromancer
